@@ -36,7 +36,7 @@ export const products: Product[] = [
     packaging: '50 kg bag',
     image: '/images/products/dumu-32-5n.jpeg',
     imageAlt: 'Rai Cement DUMU 32.5N general purpose cement 50 kg bag',
-    priceKES: null,
+    priceKES: 684,
   },
   {
     slug: 'dumu-ultra-42-5',
