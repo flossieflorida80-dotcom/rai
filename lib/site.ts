@@ -14,7 +14,7 @@ export const company = {
   regions: ['North Rift', 'South Rift', 'Nyanza', 'Western', 'Regional border economies'],
 } as const
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.rai-cement.com').replace(/\/$/, '')
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://rai-cement.com').replace(/\/$/, '')
 
 export const mainNav = [
   { href: '/', label: 'Home' },
