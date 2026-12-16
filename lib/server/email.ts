@@ -44,6 +44,7 @@ export async function sendEmail(params: {
   })
   if (error || !data?.id) {
     console.error('[email] Resend error:', error?.name, error?.message)
+    console.error('[email] Config:', { from: config.from, to: params.to ?? config.to })
     throw new EmailSendError(error?.message || 'Email provider rejected the message')
   }
   return data.id

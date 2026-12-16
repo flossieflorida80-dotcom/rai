@@ -27,10 +27,11 @@ export function emailFailure(err: unknown, what: string) {
     )
   }
   console.error(`[api] ${what} email failed:`, err instanceof Error ? err.message : err)
+  const errorMessage = err instanceof Error ? err.message : String(err)
   return NextResponse.json(
     {
       ok: false,
-      error: `We couldn't submit your ${what} right now. Nothing was sent — please try again, or call +254 746 392 602.`,
+      error: `We couldn't submit your ${what} right now. ${errorMessage}`,
     },
     { status: 502 },
   )
