@@ -2,7 +2,7 @@ import 'server-only'
 import { randomBytes } from 'node:crypto'
 import { Resend } from 'resend'
 
-const DEFAULT_RECEIVER = 'raicement237@gmail.com'
+const DEFAULT_RECEIVER = 'raicement33@gmail.com'
 const DEFAULT_FROM = 'Rai Cement Orders <onboarding@resend.dev>'
 
 export class EmailNotConfiguredError extends Error {}
